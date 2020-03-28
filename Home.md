@@ -1,19 +1,18 @@
-Welcome to the Baki-RTT wiki!
+# Welcome to the Baki-RTT wiki!
+### You can learn more about the purpose and origins of this tool here: http://www.thebakiproject.org/main/digital-tools.
 
-Notes: meeting 6/26
+The top-level `README.md` of this repository serves to explain some of the technology decisions behind how this tool works. Each file/component of the application has a description. Developers who are unfamiliar with the project can go there to learn how the internals of the tool work.
 
-### Primary Languages
-Javascript
-React
+As of March 2020, the Reversible-Transcription Tool (Scribe) is purely a client-side React app. There is no application storage beyond saving the current state of the tool to a archival `.json` file. These files have a consistent structure and are human readable (with some effort). 
 
-DraftJS - rich text editing
+If you're reading this Wiki and are curious about how this tool could potentially be expanded & improved, please read on!
 
-Language file is well-documented in Github
+## Future Considerations
+Input: 
 
-### Database component
-what do we want to be able to do?
 
-SQL
-noSQL
+Output:
 
-For now, capture changes as Github commits by requiring transcribers to create accounts in order to save their work.
+
+Analysis:
+
