@@ -1,7 +1,7 @@
 # Welcome to the Baki-RTT wiki!
-### You can learn more about the purpose and origins of this tool here: http://www.thebakiproject.org/main/digital-tools.
+### You can learn more about the purpose and origins of this tool [here](http://www.thebakiproject.org/main/digital-tools).
 
-The top-level `README.md` of this repository serves to explain some of the technology decisions behind how this tool works. Each file/component of the application has a description. Developers who are unfamiliar with the project can go there to learn how the internals of the tool work.
+The top-level [README](https://github.com/Baki-Projesi/Baki-RTT/blob/develop/README.md) of this repository serves to explain some of the technology decisions behind how this tool works. Each file/component of the application has a description. Developers who are unfamiliar with the project can go there to learn how the internals of the tool work.
 
 As of March 2020, the Reversible-Transcription Tool (Scribe) is purely a client-side React app. There is no application storage beyond saving the current state of the tool to a archival `.json` file. These files have a consistent structure and are human readable (with some effort). 
 
