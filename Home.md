@@ -3,7 +3,7 @@
 
 [Link to the application](http://baki-rtt.herokuapp.com/#/) 
 
-_It may take up to ~30s to load, depending on when it was last used._
+_It may take up to ~30s to load, depending on when the app was last used._
 
 ### Details about Scribe
 The top-level [README](https://github.com/Baki-Projesi/Baki-RTT/blob/develop/README.md) of this repository serves to explain some of the technology decisions behind how this tool works. Each file/component of the application has a description. Developers who are unfamiliar with the project can go there to learn how the internals of the tool work.
