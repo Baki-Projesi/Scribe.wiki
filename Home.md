@@ -16,13 +16,13 @@ If you're reading this Wiki and are curious about how this tool could potentiall
 Early on in the design phase of the tool, our team created mockups showcasing functionality that we thought would be useful for researchers. The tool was designed to line up with our hypothetical [user journey](https://docs.google.com/spreadsheets/d/1QMPnxbuli3PmxPSCWOEmUjh6yin_baN3d8WQRN322wY/edit?usp=sharing). You can view these mockups [here](https://drive.google.com/drive/folders/0B7HBMeoCTnr-c3pXVVlDdG8zVVk?usp=sharing).
 
 ### Future Considerations
-Input: 
+**Input**: 
 
 
-Output:
+**Output**:
 
 
-Analysis:
+**Analysis**:
 
 
-Organization: See the [projects mockup](https://drive.google.com/open?id=0B7HBMeoCTnr-NmI3LUg0SFBOTXM) to get an idea of how finished transcriptions might be discoverable by others.
+**Organization**: See the [projects mockup](https://drive.google.com/open?id=0B7HBMeoCTnr-NmI3LUg0SFBOTXM) to get an idea of how finished transcriptions might be discoverable by others.
