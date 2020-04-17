@@ -13,14 +13,14 @@ As of March 2020, the Reversible-Transcription Tool (Scribe) is purely a client-
 If you're reading this Wiki and are curious about how this tool could potentially be expanded & improved, please read on!
 
 ### Design mockups
-Early on in the design phase of the tool, our team created mockups showcasing functionality that we thought would be useful for researchers. The tool was designed to line up with our hypothetical [user journey](https://docs.google.com/spreadsheets/d/1QMPnxbuli3PmxPSCWOEmUjh6yin_baN3d8WQRN322wY/edit?usp=sharing). You can view these mockups [here](https://drive.google.com/drive/folders/0B7HBMeoCTnr-c3pXVVlDdG8zVVk?usp=sharing).
+Early on in the design phase of the tool, our team created mockups showcasing functionality that we thought would be useful for researchers. The tool was designed to line up with our hypothetical [user journey](https://docs.google.com/spreadsheets/d/1QMPnxbuli3PmxPSCWOEmUjh6yin_baN3d8WQRN322wY/edit?usp=sharing). You can view these mockups [here](https://drive.google.com/drive/folders/0B7HBMeoCTnr-c3pXVVlDdG8zVVk?usp=sharing). We encourage developers and researchers to think critically about what they need from the RTT and separate need-to-have features from nice-to-have features. 
 
 ### Future Considerations
 **Input**: 
 
 
 **Output**:
-
+The output of the RTT can be considered 'structured' data and is machine readable.
 
 **Analysis**:
 
