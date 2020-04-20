@@ -5,7 +5,7 @@
 
 _It may take up to ~30s to load, depending on when the app was last used._
 
-### Details about Scribe
+## Details about Scribe
 The top-level [README](https://github.com/Baki-Projesi/Baki-RTT/blob/develop/README.md) of this repository serves to explain some of the technology decisions behind how this tool works. Each file/component of the application has a description. Developers who are unfamiliar with the project can go there to learn how the internals of the tool work.
 
 
@@ -17,14 +17,24 @@ If you're reading this Wiki and are curious about how this tool could potentiall
 ### Design mockups
 Early on in the design phase of the tool, our team created mockups showcasing functionality that we thought would be useful for researchers. The tool was designed to line up with our hypothetical [user journey](https://docs.google.com/spreadsheets/d/1QMPnxbuli3PmxPSCWOEmUjh6yin_baN3d8WQRN322wY/edit?usp=sharing). You can view these mockups [here](https://drive.google.com/drive/folders/0B7HBMeoCTnr-c3pXVVlDdG8zVVk?usp=sharing). We encourage developers and researchers to think critically about what they need from the RTT and separate need-to-have features from nice-to-have features. 
 
-### Future Considerations
-**Input**: 
+## Future Considerations
+### Upkeep
+
+NOTE: Before changing any of the internals, it would be smart to write some unit tests that protect against regressions in functionality.
+
+The core text-editing framework powering the RTT is slightly out of date. Upgrading to a newer [release](https://github.com/facebook/draft-js/releases) might fix some existing bugs or open up additional possibilities for transcription.
+
+### Input
 
 
-**Output**:
+### Output
+
+Finished archives made using the RTT can be uploaded to a website backed by a shared database. Since their standard [JSON](https://www.w3schools.com/whatis/whatis_json.asp) format is compatible with many database systems out of the box, one can easily imagine setting up a website that accepts uploads of users' work.
+
+### Analysis
+
 The output of the RTT can be considered 'structured' data and is machine readable.
 
-**Analysis**:
+### Organization
 
-
-**Organization**: See the [projects mockup](https://drive.google.com/open?id=0B7HBMeoCTnr-NmI3LUg0SFBOTXM) to get an idea of how finished transcriptions might be discoverable by others.
+See the [projects mockup](https://drive.google.com/open?id=0B7HBMeoCTnr-NmI3LUg0SFBOTXM) to get an idea of how finished transcriptions might be discoverable by others.
