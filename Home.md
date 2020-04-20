@@ -10,7 +10,7 @@ The top-level [README](https://github.com/Baki-Projesi/Baki-RTT/blob/develop/REA
 
 
 
-As of March 2020, the Reversible-Transcription Tool (Scribe) is purely a client-side React app hosted on [Heroku](https://www.heroku.com/). You can contact Sarah Ketchley (ketchley@uw.edu) for administrative access to the application. There is no application storage beyond saving the current state of the tool to an archival `.json` file. These files have a consistent structure and are human readable (with some effort). You can look at a sample one [here](https://github.com/Baki-Projesi/Baki-RTT/blob/develop/src/assets/firstFile.json).
+As of March 2020, the Reversible-Transcription Tool (Scribe) is purely a client-side React app hosted on [Heroku](https://www.heroku.com/). You can contact Sarah Ketchley (ketchley@uw.edu) for administrative access to the Heroku dashboard. There is no application storage beyond saving the current state of the tool to an archival `.json` file. These files have a consistent structure and are human readable (with some effort). You can look at a sample one [here](https://github.com/Baki-Projesi/Baki-RTT/blob/develop/src/assets/firstFile.json).
 
 If you're reading this Wiki and are curious about how this tool could potentially be expanded & improved, please read on!
 
