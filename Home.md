@@ -8,7 +8,9 @@ _It may take up to ~30s to load, depending on when the app was last used._
 ### Details about Scribe
 The top-level [README](https://github.com/Baki-Projesi/Baki-RTT/blob/develop/README.md) of this repository serves to explain some of the technology decisions behind how this tool works. Each file/component of the application has a description. Developers who are unfamiliar with the project can go there to learn how the internals of the tool work.
 
-As of March 2020, the Reversible-Transcription Tool (Scribe) is purely a client-side React app. There is no application storage beyond saving the current state of the tool to a archival `.json` file. These files have a consistent structure and are human readable (with some effort). You can look at a simple one [here](https://github.com/Baki-Projesi/Baki-RTT/blob/develop/src/assets/firstFile.json).
+
+
+As of March 2020, the Reversible-Transcription Tool (Scribe) is purely a client-side React app hosted on [Heroku](https://www.heroku.com/). You can contact Sarah Ketchley (ketchley@uw.edu) for administrative access to the application. There is no application storage beyond saving the current state of the tool to an archival `.json` file. These files have a consistent structure and are human readable (with some effort). You can look at a sample one [here](https://github.com/Baki-Projesi/Baki-RTT/blob/develop/src/assets/firstFile.json).
 
 If you're reading this Wiki and are curious about how this tool could potentially be expanded & improved, please read on!
 
