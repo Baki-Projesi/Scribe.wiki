@@ -26,10 +26,12 @@ The core text-editing framework powering the RTT is slightly out of date. Upgrad
 
 ### Input
 
+The tool currently only supports the transcription of Turkish in Arabic/Latin script, but it would be possible to add support for additional languages. One would need to create a different rules file and hook it up to some user selection when they wish to change languages.
+
 
 ### Output
 
-Finished archives made using the RTT can be uploaded to a website backed by a shared database. Since their standard [JSON](https://www.w3schools.com/whatis/whatis_json.asp) format is compatible with many database systems out of the box, one can easily imagine setting up a website that accepts uploads of users' work.
+Finished archives made using the RTT can be uploaded to a website backed by a shared database. Since their standard [JSON](https://www.w3schools.com/whatis/whatis_json.asp) format is compatible with many database systems out of the box, one can easily imagine setting up a website that accepts uploads of users' work. See the mockups for an example of what this might look like.
 
 ### Analysis
 
