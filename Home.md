@@ -26,17 +26,18 @@ The core text-editing framework powering the RTT is slightly out of date. Upgrad
 
 ### Input
 
-The tool currently only supports the transcription of Turkish in Arabic/Latin script, but it would be possible to add support for additional languages. One would need to create a different rules file and hook it up to some user selection when they wish to change languages.
+* Support other languages — the tool currently only supports the transcription of Turkish in Arabic/Latin script, but it would be possible to add support for additional languages. One would need to create a different rules file and hook it up to some user selection when they wish to change languages.
+* Add additional language rules
 
 
 ### Output
 
-Finished archives made using the RTT can be uploaded to a website backed by a shared database. Since their standard [JSON](https://www.w3schools.com/whatis/whatis_json.asp) format is compatible with many database systems out of the box, one can easily imagine setting up a website that accepts uploads of users' work. See the mockups for an example of what this might look like.
+* Create a shared database to publish and save transcriptions to — Finished archives made using the RTT can be uploaded to a website backed by a shared database. Since their standard [JSON](https://www.w3schools.com/whatis/whatis_json.asp) format is compatible with many database systems out of the box, one can easily imagine setting up a website that accepts uploads of users' work. See the mockups for an example of what this might look like.
 
 ### Analysis
 
-The output of the RTT can be considered 'structured' data and is machine readable.
+The output of the RTT can be considered 'structured' data and is machine-readable.
 
-### Organization
+### Collaboration
 
-See the [projects mockup](https://drive.google.com/open?id=0B7HBMeoCTnr-NmI3LUg0SFBOTXM) to get an idea of how finished transcriptions might be discoverable by others.
+* Introduce authentication to facilitate collaboration — See the [projects mockup](https://drive.google.com/open?id=0B7HBMeoCTnr-NmI3LUg0SFBOTXM) to get an idea of how finished transcriptions might be discoverable by others.
