@@ -18,17 +18,17 @@ If you're reading this Wiki and are curious about how this tool could potentiall
 Early on in the design phase of the tool, our team created mockups showcasing functionality that we thought would be useful for researchers. The tool was designed to line up with our hypothetical [user journey](https://docs.google.com/spreadsheets/d/1QMPnxbuli3PmxPSCWOEmUjh6yin_baN3d8WQRN322wY/edit?usp=sharing). You can view these mockups [here](https://drive.google.com/drive/folders/0B7HBMeoCTnr-c3pXVVlDdG8zVVk?usp=sharing). We encourage developers and researchers to think critically about what they need from the RTT and separate need-to-have features from nice-to-have features. 
 
 ## Future Considerations
+
+NOTE: Write some unit tests that protect against regressions in functionality before changing any of the internals.
+
 ### Upkeep
 
-NOTE: Before changing any of the internals, it would be smart to write some unit tests that protect against regressions in functionality.
-
-The core text-editing framework powering the RTT is slightly out of date. Upgrading to a newer [release](https://github.com/facebook/draft-js/releases) might fix some existing bugs or open up additional possibilities for transcription.
+* **Upgrade to a newer release** — The core text-editing framework powering the RTT is out of date. Upgrading to a newer [release](https://github.com/facebook/draft-js/releases) might fix some existing bugs or open up additional possibilities for transcription.
 
 ### Input
 
-* **Support other languages** — the tool currently only supports the transcription of Turkish in Arabic/Latin script, but it would be possible to add support for additional languages. One would need to create a different rules file and hook it up to some user selection when they wish to change languages.
-* **Add and change language rules** — the current list of rules is not exhaustive and may require additions or changes based on transcribers needs
-* **Support offline functionality**
+* **Support other languages** — The tool currently only supports the transcription of Turkish in Arabic/Latin script, but it is possible to add support for additional languages. One would need to create a different rules file and hook it up to some user selection when they wish to change languages.
+* **Add and change language rules** — The current list of rules is not exhaustive and may require additions or changes based on transcribers' needs.
 
 
 ### Output
@@ -43,9 +43,10 @@ The core text-editing framework powering the RTT is slightly out of date. Upgrad
 
 * **Introduce authentication to facilitate collaboration** — See the [projects mockup](https://drive.google.com/open?id=0B7HBMeoCTnr-NmI3LUg0SFBOTXM) to get an idea of how finished transcriptions might be discoverable by others.
 * **Create a project management system** — Allow transcribers to work on multiple transcriptions projects and save their work to those respective projects
+* **Support offline functionality** — Transcribers do not always have the means of being connected to the internet, especially when working from libraries, so they may need offline functionality once other collaboration features are added.
 
 ### UI Changes
 * **Help transcribers read the manuscripts** — Allow transcribers to zoom in and out in the manuscript image viewer so they can transcribe quickly and easily. 
 
 ### Possible Needs
-* **Only show needed windows** — transcribers may not need the manuscript image viewer if they are working in a library with an actual paper version of the manuscript. Validate whether or not this is a need. Potentially allow transcribers hide the manuscript viewer if they don't have a need for it.
+* **Only show needed windows** — Transcribers may not need the manuscript image viewer if they are working in a library with an actual paper version of the manuscript. Validate whether or not this is a need. Potentially allow transcribers hide the manuscript viewer if they don't have a need for it.
