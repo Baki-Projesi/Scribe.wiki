@@ -19,7 +19,7 @@ Early on in the design phase of the tool, our team created mockups showcasing fu
 
 ## Future Considerations
 
-NOTE: Write some unit tests that protect against regressions in functionality before changing any of the internals.
+NOTE: Write unit tests to protect against regressions in functionality before changing any of the internals.
 
 ### Upkeep
 
@@ -49,4 +49,4 @@ NOTE: Write some unit tests that protect against regressions in functionality be
 * **Help transcribers read the manuscripts** — Allow transcribers to zoom in and out in the manuscript image viewer so they can transcribe quickly and easily. 
 
 ### Possible Needs
-* **Only show needed windows** — Transcribers may not need the manuscript image viewer if they are working in a library with an actual paper version of the manuscript. Validate whether or not this is a need. Potentially allow transcribers hide the manuscript viewer if they don't have a need for it.
+* **Only show needed windows** — Transcribers may not need the manuscript image viewer if they are working in a library with an actual paper version of the manuscript. Validate whether or not this is a need. Potentially allow transcribers to hide the manuscript viewer if they don't have a need for it.
