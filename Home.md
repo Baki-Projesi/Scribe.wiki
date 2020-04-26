@@ -28,6 +28,7 @@ The core text-editing framework powering the RTT is slightly out of date. Upgrad
 
 * **Support other languages** — the tool currently only supports the transcription of Turkish in Arabic/Latin script, but it would be possible to add support for additional languages. One would need to create a different rules file and hook it up to some user selection when they wish to change languages.
 * **Add and change language rules** — the current list of rules is not exhaustive and may require additions or changes based on transcribers needs
+* **Support offline functionality**
 
 
 ### Output
@@ -41,3 +42,10 @@ The core text-editing framework powering the RTT is slightly out of date. Upgrad
 ### Collaboration
 
 * **Introduce authentication to facilitate collaboration** — See the [projects mockup](https://drive.google.com/open?id=0B7HBMeoCTnr-NmI3LUg0SFBOTXM) to get an idea of how finished transcriptions might be discoverable by others.
+* **Create a project management system** — Allow transcribers to work on multiple transcriptions projects and save their work to those respective projects
+
+### UI Changes
+* **Help transcribers read the manuscripts** — Allow transcribers to zoom in and out in the manuscript image viewer so they can transcribe quickly and easily. 
+
+### Possible Needs
+* **Only show needed windows** — transcribers may not need the manuscript image viewer if they are working in a library with an actual paper version of the manuscript. Validate whether or not this is a need. Potentially allow transcribers hide the manuscript viewer if they don't have a need for it.
