@@ -14,8 +14,9 @@ As of March 2020, the Reversible-Transcription Tool (Scribe) is purely a client-
 
 If you're reading this Wiki and are curious about how this tool could potentially be expanded & improved, please read on!
 
-### Design mockups
-Early on in the design phase of the tool, our team created mockups showcasing functionality that we thought would be useful for researchers. The tool was designed to line up with our hypothetical user journey:
+### Design
+
+The tool was designed to line up with our hypothetical user journey:
 
 #### Planning
 
