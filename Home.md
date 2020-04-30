@@ -15,37 +15,37 @@ As of March 2020, the Reversible-Transcription Tool (Scribe) is purely a client-
 If you're reading this Wiki and are curious about how this tool could potentially be expanded & improved, please read on!
 
 ### Design mockups
-Early on in the design phase of the tool, our team created mockups showcasing functionality that we thought would be useful for researchers. The tool was designed to line up with our hypothetical user journey.
+Early on in the design phase of the tool, our team created mockups showcasing functionality that we thought would be useful for researchers. The tool was designed to line up with our hypothetical user journey:
 
 #### Planning
 
-**Information needs:** Which works from a collection should I transcribe? How do I access manuscripts from libraries that are abroad? Do I have permission to transcribe these texts? Which font should I use? How can I create shortcuts that I can use in word processors to enter special Turkish characters?
+**Information needs:** Which works from a collection should I transcribe? How do I access manuscripts from libraries that are abroad? Do I have permission to transcribe these texts? Which fonts should I use? How can I create shortcuts that I can use in word processors to enter special Turkish characters?
 
-**Pain points:** This takes a lot of overhead work to setup character shortcuts in word processors and review library copyright permissions. Once my personal system/process is set up and permissions have been obtained, I can proceed
+**Pain points:** It takes a lot of overhead work to setup character shortcuts in word processors and review library copyright permissions. I can start once my personal system/process is set up.
 
-**Opportunity:** Creating a standardized process will give the researcher consistency and mitigate the need to set up a personal system for transcription before getting started
+**Opportunity:** Creating a standardized process will give me consistency and mitigate the need to set up a personal system for transcription.
 
 #### Transcription
 
 **Information needs:** Why does transcribing take so long? Is there a better way to cross-compare the Ottoman Arabic script with the Latin based Turkish script rather than on paper? How should I indicate that some words and/or characters are illegible?
 
-**Pain points:** It takes an enormous amount of time to transcribe. Text are manually transcribed into the transcription alphabet (phonetic) on paper and then that will be turned into the desired language in a word processor
+**Pain points:** It takes an enormous amount of time to transcribe. Texts are manually transcribed into the transcription alphabet (phonetic) on paper and then turned into the desired language in a word processor.
 
-**Opportunity:** We will eliminate the need to manually transcribe on paper from one script to another. The proposed tool will take considerably less time to use and produce a wider range of outputs for the same amount of time transcribing
+**Opportunity:** We will eliminate the need to manually transcribe on paper from one script to another. The proposed tool will take considerably less time to use and produce a wider range of outputs for the same amount of time transcribing.
 
 #### Validation
 
-**Information needs:** How do I know that the reverse-transcription will be correct? What is the best way to manually compare one text to another? What footnotes should I enter to communicate editorial decisions that I've made? 
+**Information needs:** How do I know that the reverse-transcription is correct? What is the best way to manually compare one text to another? What notes should I enter to communicate editorial decisions that I've made? 
 
-**Pain points:** Many transcriptions have editorial decisions that were made but not documented, so those choices are unclear to the next reader
+**Pain points:** Many transcriptions have editorial decisions that were made but not documented, so those choices are unclear to the next reader.
 
-**Opportunity:** We will allow transcribers to leave comments at every line (and maybe even for words or specific symbols) so that future readers know why choices were made. This also encourages collaboration in the field 
+**Opportunity:** We will allow transcribers to leave comments at every line (and maybe even for words or specific symbols) so that future readers know what and why choices were made. This also encourages collaboration in the field.
 
 #### Publish
 
 **Information needs:** How can I be sure that others can use my completed work? How can I be sure that others have not done this transcription work before?
 
-**Pain points:** There is no collaboration in the current process. There is no way for a transcriber to thoroughly check if this has already been done. I cannot securely publish my work for others to see
+**Pain points:** There is no collaboration in the current process. There is no way for me to thoroughly check if the work has already been done. I cannot securely publish my work for others to see.
 
 **Opportunity:** We will allow the transcriber to have their own collections that they can save. And if they would like to publish, they submit for approval. Once approved, their transcription will appear in our archives. 
 
@@ -57,9 +57,9 @@ Early on in the design phase of the tool, our team created mockups showcasing fu
 
 **Opportunity:** We will create a notification system that sends out emails to a user if others post comments on their published work. This will alleviate people from having to check the Tool's archives consistently to see if anyone has commented.
 
-We encourage developers and researchers to think critically about what they need from the RTT and separate need-to-have features from nice-to-have features. 
-
 ## Future Considerations
+
+We encourage developers and researchers to think critically about what they need from the RTT and separate need-to-have features from nice-to-have features. 
 
 NOTE: Write unit tests to protect against regressions in functionality before changing any of the internals.
 
