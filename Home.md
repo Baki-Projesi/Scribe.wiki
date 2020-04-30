@@ -35,7 +35,7 @@ NOTE: Write unit tests to protect against regressions in functionality before ch
 
 * **Create a shared database to publish and save transcriptions** — Finished archives made using the RTT can be uploaded to a website backed by a shared database. Since their standard [JSON](https://www.w3schools.com/whatis/whatis_json.asp) format is compatible with many database systems out of the box, one can easily imagine setting up a website that accepts uploads of users' work.
 
-Example:
+#### Example:
 * [View all transcriptions](http://www.thebakiproject.org/wp-content/uploads/2020/04/Archives.pdf)
 * [Add transcription metadata](http://www.thebakiproject.org/wp-content/uploads/2020/04/Metadata.png)
 * [Add transcription metadata (expanded)](http://www.thebakiproject.org/wp-content/uploads/2020/04/Metadata-expanded.png)
