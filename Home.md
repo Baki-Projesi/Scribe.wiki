@@ -15,7 +15,49 @@ As of March 2020, the Reversible-Transcription Tool (Scribe) is purely a client-
 If you're reading this Wiki and are curious about how this tool could potentially be expanded & improved, please read on!
 
 ### Design mockups
-Early on in the design phase of the tool, our team created mockups showcasing functionality that we thought would be useful for researchers. The tool was designed to line up with our hypothetical [user journey](https://docs.google.com/spreadsheets/d/1QMPnxbuli3PmxPSCWOEmUjh6yin_baN3d8WQRN322wY/edit?usp=sharing). You can view these mockups [here](https://drive.google.com/drive/folders/0B7HBMeoCTnr-c3pXVVlDdG8zVVk?usp=sharing). We encourage developers and researchers to think critically about what they need from the RTT and separate need-to-have features from nice-to-have features. 
+Early on in the design phase of the tool, our team created mockups showcasing functionality that we thought would be useful for researchers. The tool was designed to line up with our hypothetical user journey.
+
+#### Planning
+
+**Information needs:** Which works from a collection should I transcribe? How do I access manuscripts from libraries that are abroad? Do I have permission to transcribe these texts? Which font should I use? How can I create shortcuts that I can use in word processors to enter special Turkish characters?
+
+**Pain points:** This takes a lot of overhead work to setup character shortcuts in word processors and review library copyright permissions. Once my personal system/process is set up and permissions have been obtained, I can proceed
+
+**Opportunity:** Creating a standardized process will give the researcher consistency and mitigate the need to set up a personal system for transcription before getting started
+
+#### Transcription
+
+**Information needs:** Why does transcribing take so long? Is there a better way to cross-compare the Ottoman Arabic script with the Latin based Turkish script rather than on paper? How should I indicate that some words and/or characters are illegible?
+
+**Pain points:** It takes an enormous amount of time to transcribe. Text are manually transcribed into the transcription alphabet (phonetic) on paper and then that will be turned into the desired language in a word processor
+
+**Opportunity:** We will eliminate the need to manually transcribe on paper from one script to another. The proposed tool will take considerably less time to use and produce a wider range of outputs for the same amount of time transcribing
+
+#### Validation
+
+**Information needs:** How do I know that the reverse-transcription will be correct? What is the best way to manually compare one text to another? What footnotes should I enter to communicate editorial decisions that I've made? 
+
+**Pain points:** Many transcriptions have editorial decisions that were made but not documented, so those choices are unclear to the next reader
+
+**Opportunity:** We will allow transcribers to leave comments at every line (and maybe even for words or specific symbols) so that future readers know why choices were made. This also encourages collaboration in the field 
+
+#### Publish
+
+**Information needs:** How can I be sure that others can use my completed work? How can I be sure that others have not done this transcription work before?
+
+**Pain points:** There is no collaboration in the current process. There is no way for a transcriber to thoroughly check if this has already been done. I cannot securely publish my work for others to see
+
+**Opportunity:** We will allow the transcriber to have their own collections that they can save. And if they would like to publish, they submit for approval. Once approved, their transcription will appear in our archives. 
+
+#### Comment
+
+**Information needs:** How do I ask questions of the transcriber who worked on this document? Is there a way that I can reach this transcriber?
+
+**Pain points:** Previously published work might be incorrect and I may not have any way to reach the transcriber to ask about an editorial decision
+
+**Opportunity:** We will create a notification system that sends out emails to a user if others post comments on their published work. This will alleviate people from having to check the Tool's archives consistently to see if anyone has commented.
+
+We encourage developers and researchers to think critically about what they need from the RTT and separate need-to-have features from nice-to-have features. 
 
 ## Future Considerations
 
