@@ -33,7 +33,13 @@ NOTE: Write unit tests to protect against regressions in functionality before ch
 
 ### Output
 
-* **Create a shared database to publish and save transcriptions** — Finished archives made using the RTT can be uploaded to a website backed by a shared database. Since their standard [JSON](https://www.w3schools.com/whatis/whatis_json.asp) format is compatible with many database systems out of the box, one can easily imagine setting up a website that accepts uploads of users' work. See the mockups for an example of what this might look like.
+* **Create a shared database to publish and save transcriptions** — Finished archives made using the RTT can be uploaded to a website backed by a shared database. Since their standard [JSON](https://www.w3schools.com/whatis/whatis_json.asp) format is compatible with many database systems out of the box, one can easily imagine setting up a website that accepts uploads of users' work.
+
+Example:
+* [View all transcriptions](http://www.thebakiproject.org/wp-content/uploads/2020/04/Archives.pdf)
+* [Add transcription metadata](http://www.thebakiproject.org/wp-content/uploads/2020/04/Metadata.png)
+* [Add transcription metadata (expanded)](http://www.thebakiproject.org/wp-content/uploads/2020/04/Metadata-expanded.png)
+* [View lines with notes](http://www.thebakiproject.org/wp-content/uploads/2020/04/Tool-with-notes.png)
 
 ### Analysis
 
@@ -45,8 +51,15 @@ NOTE: Write unit tests to protect against regressions in functionality before ch
 * **Create a project management system** — Allow transcribers to work on multiple transcriptions projects and save their work to those respective projects
 * **Support offline functionality** — Transcribers do not always have the means of being connected to the internet, especially when working from libraries, so they may need offline functionality once other collaboration features are added.
 
+Example
+* [View projects, collaborators, and comments](http://www.thebakiproject.org/wp-content/uploads/2020/04/My-Projects.pdf)
+
+
 ### UI Changes
 * **Help transcribers read the manuscripts** — Allow transcribers to zoom in and out in the manuscript image viewer so they can transcribe quickly and easily. 
+
+Example
+* [Optimize UI layout](http://www.thebakiproject.org/wp-content/uploads/2020/04/Tool.png)
 
 ### Possible Needs
 * **Hide the manuscript image viewer** — Transcribers may not need the manuscript image viewer if they are working in a library with an actual paper version of the manuscript. Validate whether or not this is a need. Potentially allow transcribers to hide the manuscript viewer if they don't have a need for it.
