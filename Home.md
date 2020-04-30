@@ -29,11 +29,13 @@ NOTE: Write unit tests to protect against regressions in functionality before ch
 
 * **Support other languages** — The tool currently only supports the transcription of Turkish in Arabic/Latin script, but it is possible to add support for additional languages. One would need to create a different rules file and hook it up to some user selection when they wish to change languages.
 * **Add and change language rules** — The current list of rules is not exhaustive and may require additions or changes based on transcribers' needs.
+* **Identify which rules are Turkish, Arabic, and Persian** - add another metadata field that records which language the rule is associated with
 
 
 ### Output
 
 * **Create a shared database to publish and save transcriptions** — Finished archives made using the RTT can be uploaded to a website backed by a shared database. Since their standard [JSON](https://www.w3schools.com/whatis/whatis_json.asp) format is compatible with many database systems out of the box, one can easily imagine setting up a website that accepts uploads of users' work.
+* **Correct the output for "eyi"** – selecting the rule "eyi" uses the wrong output because "yi" is a valid combination. The tool uses the "yi" transcription rule in the output instead of "eyi." The tool needs to be updated to allow for longer strings that contain rules that are substrings.
 
 #### Example:
 * [View all transcriptions](http://www.thebakiproject.org/wp-content/uploads/2020/04/Archives.pdf)
@@ -48,7 +50,7 @@ NOTE: Write unit tests to protect against regressions in functionality before ch
 ### Collaboration
 
 * **Introduce authentication to facilitate collaboration** — See the [projects mockup](https://drive.google.com/open?id=0B7HBMeoCTnr-NmI3LUg0SFBOTXM) to get an idea of how finished transcriptions might be discoverable by others.
-* **Create a project management system** — Allow transcribers to work on multiple transcriptions projects and save their work to those respective projects
+* **Create a project management system** — Allow transcribers to work on multiple transcriptions projects and save their work to those respective projects.
 * **Support offline functionality** — Transcribers do not always have the means of being connected to the internet, especially when working from libraries, so they may need offline functionality once other collaboration features are added.
 
 #### Example
@@ -56,7 +58,9 @@ NOTE: Write unit tests to protect against regressions in functionality before ch
 
 
 ### UI Changes
-* **Help transcribers read the manuscripts** — Allow transcribers to zoom in and out in the manuscript image viewer so they can transcribe quickly and easily. 
+* **Help transcribers read the manuscripts** — Allow transcribers to zoom in and out in the manuscript image viewer so they can transcribe quickly and easily.
+* **Highlight option actively selected in the transcription rule dropdown**
+* **Add a setting for whether or not the transcriber wants to include line numbers**
 
 #### Example
 * [Optimize UI layout](http://www.thebakiproject.org/wp-content/uploads/2020/04/Tool.png)
