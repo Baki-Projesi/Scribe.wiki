@@ -51,14 +51,14 @@ NOTE: Write unit tests to protect against regressions in functionality before ch
 * **Create a project management system** — Allow transcribers to work on multiple transcriptions projects and save their work to those respective projects
 * **Support offline functionality** — Transcribers do not always have the means of being connected to the internet, especially when working from libraries, so they may need offline functionality once other collaboration features are added.
 
-Example
+#### Example
 * [View projects, collaborators, and comments](http://www.thebakiproject.org/wp-content/uploads/2020/04/My-Projects.pdf)
 
 
 ### UI Changes
 * **Help transcribers read the manuscripts** — Allow transcribers to zoom in and out in the manuscript image viewer so they can transcribe quickly and easily. 
 
-Example
+#### Example
 * [Optimize UI layout](http://www.thebakiproject.org/wp-content/uploads/2020/04/Tool.png)
 
 ### Possible Needs
