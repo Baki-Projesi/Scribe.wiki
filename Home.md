@@ -76,8 +76,8 @@ _NOTE: Write unit tests to protect against regressions in functionality before c
 
 * **Support other languages** — The tool currently only supports the transcription of Turkish in Arabic/Latin script, but it is possible to add support for additional languages. One would need to create a different rules file and hook it up to some user selection when they wish to change languages.
 * **Add and change language rules** — The current list of rules is not exhaustive and may require additions or changes based on transcribers' needs.
-* **Identify which rules are Turkish, Arabic, and Persian** — Add another metadata field that records which language the rule is associated with
-* **Allow transcribers to select an option using arrows on their keyboard or clicking rather than forcing the transcriber to type the option's number**
+* **Identify which rules are Turkish, Arabic, and Persian** — Add another metadata field that records which language the rule is associated with.
+* **Help transcribers select an option** — Allow transcribers to select an option using arrows on their keyboard or clicking rather than forcing the transcriber to type the option's number.
 
 
 ### Output
