@@ -50,7 +50,7 @@ _Pain points:_ Many transcriptions have editorial decisions that were made but n
 
 _Opportunity:_ We will allow transcribers to leave comments at every line (and maybe even for words or specific symbols) so that future readers know what and why choices were made. This also encourages collaboration in the field.
 
-#### Publish
+#### Publishing
 
 _Information needs:_ How can I be sure that others can use my completed work? How can I be sure that others have not done this transcription work before?
 
@@ -58,7 +58,7 @@ _Pain points:_ There is no collaboration in the current process. There is no way
 
 _Opportunity:_ We will allow the transcriber to have their own collections that they can save. And if they would like to publish, they submit for approval. Once approved, their transcription will appear in our archives. 
 
-#### Comment
+#### Commenting
 
 _Information needs:_ How do I ask questions of the transcriber who worked on this document? Is there a way that I can reach this transcriber?
 
