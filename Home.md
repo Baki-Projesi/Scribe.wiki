@@ -1,4 +1,4 @@
-# Welcome to the Baki-RTT wiki!
+# Welcome to the Scribe wiki!
 
 ### [View the tool](http://baki-rtt.herokuapp.com/#/) 
 
@@ -64,13 +64,13 @@ _Opportunity:_ We will create a notification system that sends out emails to a u
 
 ## Future Considerations
 
-We encourage developers and researchers to think critically about what they need from the RTT and separate need-to-have features from nice-to-have features. 
+We encourage developers and researchers to think critically about what they need from Scribe and separate need-to-have features from nice-to-have features. 
 
 _NOTE: Write unit tests to protect against regressions in functionality before changing any of the internals._
 
 ### Upkeep
 
-* **Upgrade to a newer release** — The core text-editing framework powering the RTT is out of date. Upgrading to a newer [release](https://github.com/facebook/draft-js/releases) might fix some existing bugs or open up additional possibilities for transcription.
+* **Upgrade to a newer release** — The core text-editing framework powering Scribe is out of date. Upgrading to a newer [release](https://github.com/facebook/draft-js/releases) might fix some existing bugs or open up additional possibilities for transcription.
 
 ### Input
 
@@ -82,7 +82,7 @@ _NOTE: Write unit tests to protect against regressions in functionality before c
 
 ### Output
 
-* **Create a shared database to publish and save transcriptions** — Finished archives made using the RTT can be uploaded to a website backed by a shared database. Since their standard [JSON](https://www.w3schools.com/whatis/whatis_json.asp) format is compatible with many database systems out of the box, one can easily imagine setting up a website that accepts uploads of users' work.
+* **Create a shared database to publish and save transcriptions** — Finished archives made using Scribe can be uploaded to a website backed by a shared database. Since their standard [JSON](https://www.w3schools.com/whatis/whatis_json.asp) format is compatible with many database systems out of the box, one can easily imagine setting up a website that accepts uploads of users' work.
 * **Correct the output for "eyi"** — Selecting the rule "eyi" uses the wrong output because "yi" is a valid combination. The tool uses the "yi" transcription rule in the output instead of "eyi." The tool needs to be updated to allow for longer strings that contain rules that are substrings.
 
 #### Example:
@@ -93,7 +93,7 @@ _NOTE: Write unit tests to protect against regressions in functionality before c
 
 ### Analysis
 
-* **Identify and apply machine learning opportunities** — The output of the RTT can be considered 'structured' data and is machine-readable. Manuscript images and transcriptions could potentially be analyzed to identify how authors' handwriting, diction, and grammar changes over time.
+* **Identify and apply machine learning opportunities** — The output of Scribe is considered 'structured' data and machine-readable. Manuscript images and transcriptions could potentially be analyzed to identify how authors' handwriting, diction, and grammar changes over time.
 
 ### Collaboration
 
