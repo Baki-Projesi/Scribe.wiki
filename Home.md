@@ -1,5 +1,7 @@
 # Welcome to the Scribe wiki!
 
+Scribe was created by The Baki Project, a Newbook Digital Texts in the Humanities project. Researchers, primarily from the University of Washington (UW), Turkish transcriptionists, Ottomanist scholars, and a UW iSchool Informatics capstone team worked together to produce this tool designed to mitigate the faith gap between Arabic and Latin-based Turkish manuscripts.
+
 ### [View the tool](http://baki-rtt.herokuapp.com/#/) 
 
 _It may take up to 30 seconds to load, depending on when the tool was last used._
@@ -17,6 +19,8 @@ _It may take up to 30 seconds to load, depending on when the tool was last used.
 The top-level [README](https://github.com/Baki-Projesi/Baki-RTT/blob/develop/README.md) of this repository serves to explain some of the technology decisions behind how this tool works. Each file/component of the application has a description. Developers who are unfamiliar with the project can go there to learn how the internals of the tool work.
 
 As of April 2020, the Reversible-Transcription Tool (Scribe) is purely a client-side React app hosted on [Heroku](https://www.heroku.com/). You can contact Sarah Ketchley (ketchley@uw.edu) for administrative access to the Heroku dashboard. There is no application storage beyond saving the current state of the tool to an archival `.json` file. These files have a consistent structure and are human-readable (with some effort). You can look at a sample one [here](https://github.com/Baki-Projesi/Baki-RTT/blob/develop/src/assets/firstFile.json).
+
+[Learn more about the technology powering Scribe] ()
 
 ### Design
 
