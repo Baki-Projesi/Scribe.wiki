@@ -112,12 +112,10 @@ _NOTE: Write unit tests to protect against regressions in functionality before c
 
 
 ### UI Changes
-* **Help transcribers read the manuscripts** — Allow transcribers to zoom in and out in the manuscript image viewer so they can transcribe quickly and easily.
+* **Help transcribers read the manuscripts** — Allow transcribers to zoom in and out in the manuscript image viewer so they can transcribe quickly and easily. Allow transcribers to upload and read multiple paged documents.
+* **Hide the manuscript image viewer** — Transcribers may not need the manuscript image viewer if they are working in a library with an actual paper version of the manuscript or if they have the document open in another window. Allow transcribers to hide the manuscript viewer if they don't have a need for it
 * **Highlight option actively selected in the transcription rule dropdown**
 * **Add a setting for whether or not the transcriber wants to include line numbers**
 
 #### Example
 * [Optimize UI layout](http://www.thebakiproject.org/wp-content/uploads/2020/04/Tool.png)
-
-### Possible Needs
-* **Hide the manuscript image viewer** — Transcribers may not need the manuscript image viewer if they are working in a library with an actual paper version of the manuscript. Validate whether or not this is a need. Potentially allow transcribers to hide the manuscript viewer if they don't have a need for it.
