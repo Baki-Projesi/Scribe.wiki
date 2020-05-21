@@ -11,6 +11,7 @@ _It may take up to 30 seconds to load, depending on when the tool was last used.
 ## Who this wiki is for
 * Developers who are interested in improving the tool
 * Transcribers who are interested in learning about how this tool could be expanded upon and improved
+
 [Learn how to start transcribing with Scribe](https://drive.google.com/open?id=19t10E9jipxkByj2P4F_HX9ITCsaf0GaP)
 
 ## About Scribe
