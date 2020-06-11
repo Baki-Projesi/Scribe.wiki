@@ -113,7 +113,7 @@ _NOTE: Write unit tests to protect against regressions in functionality before c
 
 ### UI Changes
 * **Help transcribers read the manuscripts** — Allow transcribers to zoom in and out in the manuscript image viewer so they can transcribe quickly and easily. Allow transcribers to upload and read multiple paged documents.
-* **Highlight option actively selected in the transcription rule dropdown**
+* **Highlight the actively selected disambiguation rule in the dropdown**
 * **Add a setting for whether or not the transcriber wants to include line numbers**
 
 #### Example
